@@ -1,23 +1,24 @@
 ---
-title: The Future We Choose
-subtitle: Surviving the Climate Crisis
+asin: null
 authors:
   - lastName: Figueres
     firstName: Christiana
   - lastName: Rivett-Carnac
     firstName: Tom
-narrators:
-  - lastName: Figueres
-    firstName: Christiana
-  - lastName: Rivett-Carnac
-    firstName: Tom
-yearPublished: null
+coverImage: the-future-we-choose.jpg
+finishedAt: null
 isbn10: null
 isbn13: null
-asin: null
+narrators:
+  - lastName: Rivett-Carnac
+    firstName: Tom
+  - lastName: Figueres
+    firstName: Christiana
+rating: null
 series: null
 startedAt: null
-finishedAt: null
-rating: null
-coverImage: the-future-we-choose.jpeg
+storygraphId: df4314be-e660-43fc-a372-54b3ac7164ef
+subtitle: Surviving the Climate Crisis
+title: The Future We Choose
+yearPublished: 2020
 ---

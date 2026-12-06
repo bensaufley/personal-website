@@ -1,17 +1,20 @@
 ---
-title: White Tears/Brown Scars
-subtitle: null
+asin: null
 authors:
   - lastName: Hamad
     firstName: Ruby
-narrators: []
-yearPublished: 2019
+coverImage: white-tears-brown-scars.jpg
+finishedAt: null
 isbn10: null
 isbn13: null
-asin: null
+narrators:
+  - lastName: Marnò
+    firstName: Mozhan
+rating: null
 series: null
 startedAt: null
-finishedAt: null
-rating: null
-coverImage: white-tears-brown-scars.jpg
+storygraphId: bb53f053-e5ac-4632-bc24-b0daaaaaf2be
+subtitle: How White Feminism Betrays Women of Color
+title: White Tears/Brown Scars
+yearPublished: 2019
 ---

@@ -1,19 +1,20 @@
 ---
-title: The Age of Magical Overthinking
-subtitle: Notes on Modern Irrationality
+asin: null
 authors:
   - lastName: Montell
     firstName: Amanda
+coverImage: the-age-of-magical-overthinking.jpg
+finishedAt: null
+isbn10: null
+isbn13: null
 narrators:
   - lastName: Montell
     firstName: Amanda
-yearPublished: 2024
-isbn10: null
-isbn13: null
-asin: null
+rating: null
 series: null
 startedAt: null
-finishedAt: null
-rating: null
-coverImage: the-age-of-magical-overthinking.jpeg
+storygraphId: c6fab1c6-5506-48e1-a719-6f2758d5eb07
+subtitle: Notes on Modern Irrationality
+title: The Age of Magical Overthinking
+yearPublished: 2024
 ---

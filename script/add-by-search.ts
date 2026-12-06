@@ -13,7 +13,7 @@ if (!searchStr) {
 const dom = await req(SEARCH_PATH.replace('%s', encodeURIComponent(searchStr)));
 
 const ul = dom.getElementById('search-results-ul');
-const items = ul?.querySelectorAll('li a[href^="/book"]') as HTMLAnchorElement[] | undefined;
+const items = ul?.querySelectorAll('li.book-list-item:has(a[href^="/book"])') as HTMLAnchorElement[] | undefined;
 if (!items?.length) {
   console.error('No search results found for the provided search string.');
   process.exit(1);
@@ -24,24 +24,13 @@ if (items.length > 1) {
   const response = await select({
     message: 'Multiple search results found. Please select the correct one:',
     choices: items.map((item) => ({
-      name: `${item
-        .querySelector('h1')!
-        .textContent?.trim()
-        .split('\n')
-        .map((v) => v.trim())
-        .filter(Boolean)
-        .join(' - ')}, by ${item
-        .querySelector('h2')!
-        .textContent.split('\n')
-        .map((v) => v.trim())
-        .filter(Boolean)
-        .join(' - ')}`,
-      value: item.getAttribute('href')!,
+      name: `${item.querySelector('h1')!.textContent?.trim()}`,
+      value: item.querySelector('a[href^="/book"]')!.getAttribute('href')!,
     })),
   });
   href = response;
 } else {
-  href = items.at(0)!.getAttribute('href')!;
+  href = items.at(0)!.querySelector('a[href^="/book"]')!.getAttribute('href')!;
 }
 
 if (!/\/books\//.test(href ?? '')) {

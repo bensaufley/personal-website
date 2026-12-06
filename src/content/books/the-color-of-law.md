@@ -1,19 +1,20 @@
 ---
-title: The Color of Law
-subtitle: A Forgotten History of How Our Government Segregated America
+asin: null
 authors:
-  - lastName: Gimenez
-    firstName: Mark
+  - lastName: Rothstein
+    firstName: Richard
+coverImage: the-color-of-law.jpg
+finishedAt: null
+isbn10: '0739323245'
+isbn13: '9780739323243'
 narrators:
   - lastName: Lewis
     firstName: Brian Keith
-yearPublished: 2005
-isbn10: '0739323245'
-isbn13: '9780739323243'
-asin: null
+rating: null
 series: null
 startedAt: null
-finishedAt: null
-rating: null
-coverImage: the-color-of-law.jpg&width=270&height=270&type=webp
+storygraphId: 79413d11-2eec-42b8-831d-d2d8a00eeb20
+subtitle: A Forgotten History of How Our Government Segregated America
+title: The Color of Law
+yearPublished: 2017
 ---
