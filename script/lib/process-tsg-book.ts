@@ -26,7 +26,10 @@ export const processTsgBook = async (path: string, force = false): Promise<Proce
   const doc = await req(path);
 
   // Button has .read-status-button if not in library, and .read-status-label if in library
-  const libraryStatus = doc.querySelector('.on-book-page.action-menu .read-status-label')?.textContent?.trim();
+  const libraryStatus = doc
+    .querySelector('.on-book-page.action-menu .read-status-label')
+    ?.textContent?.trim()
+    .toLowerCase();
   if (libraryStatus || force) {
     debug('Book is already in library or force flag is set, proceeding to extract data.');
 
