@@ -1,19 +1,20 @@
 ---
-title: Dear Writer
-subtitle: Pep Talks & Practical Advice for the Creative Life
+asin: null
 authors:
-  - firstName: Maggie
-    lastName: Smith
-narrators:
-  - firstName: Maggie
-    lastName: Smith
-yearPublished: 2025
+  - lastName: Smith
+    firstName: Maggie
+coverImage: dear-writer.jpg
+finishedAt: null
 isbn10: null
 isbn13: '9781797193335'
-asin: null
+narrators:
+  - lastName: Smith
+    firstName: Maggie
+rating: null
 series: null
 startedAt: 2025-06-02
-finishedAt: null
-rating: null
-coverImage: dear-writer.jpg
+storygraphId: de293c73-7d21-4fe7-92be-658763fa34dc
+subtitle: Pep Talks & Practical Advice for the Creative Life
+title: Dear Writer
+yearPublished: 2025
 ---

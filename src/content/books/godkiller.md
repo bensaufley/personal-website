@@ -14,7 +14,7 @@ rating: null
 series:
   name: Fallen Gods
   volume: 1
-startedAt: null
+startedAt: 2026-12-07
 storygraphId: 5335612f-033d-44a1-839b-b1629a200bf4
 subtitle: null
 title: Godkiller
