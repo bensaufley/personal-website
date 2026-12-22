@@ -4,7 +4,7 @@ authors:
   - lastName: Kaner
     firstName: Hannah
 coverImage: godkiller.jpg
-finishedAt: null
+finishedAt: 2026-12-15
 isbn10: null
 isbn13: null
 narrators:

@@ -13,7 +13,7 @@ export const syncUpNext = async () => {
   const startOfSection = raw.indexOf('<div id="up-next-book-panes"');
   if (startOfSection < 0) throw new Error('Cannot find Up Next section on To Read page');
   const fromStart = raw.slice(startOfSection);
-  const endOfSection = fromStart.indexOf('<hr ');
+  const endOfSection = fromStart.indexOf('<form action="/filter-to-read');
   if (endOfSection < 0) throw new Error('Cannot find end of Up Next section');
   let section = fromStart.slice(0, endOfSection);
   section = section.replaceAll(/(<h3.*(?<!<\/h3>)$)/gm, '$1</h3>');
