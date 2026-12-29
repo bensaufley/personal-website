@@ -4,13 +4,13 @@ authors:
   - lastName: Sullivan
     firstName: Michael J.
 coverImage: age-of-empyre.png
-finishedAt: null
+finishedAt: 2026-12-28
 isbn10: null
 isbn13: null
 narrators:
   - lastName: Reynolds
     firstName: Tim Gerard
-rating: null
+rating: 4
 series:
   name: The Legends of the First Empire
   volume: 6
