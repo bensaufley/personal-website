@@ -14,7 +14,7 @@ rating: 4
 series:
   name: The Legends of the First Empire
   volume: 6
-startedAt: null
+startedAt: 2026-12-24
 storygraphId: d6ef73f4-c159-4ca3-b675-165d332fcb66
 subtitle: null
 title: Age of Empyre
